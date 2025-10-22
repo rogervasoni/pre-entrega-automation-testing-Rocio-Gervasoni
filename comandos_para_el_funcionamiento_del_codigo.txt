@@ -1,0 +1,9 @@
+
+
+1. **"Pre-Entrega Talento Tech Testing Automatizacion Rocio Gervasoni 2025"**
+2. **Ejecutar:** 
+   en git bash
+   pip install -r requirements.txt
+
+3. **Ejecutar los test: pytest y para todo con reporte incusive
+      pytest -v --html=reporte.html --self-contained-html**
